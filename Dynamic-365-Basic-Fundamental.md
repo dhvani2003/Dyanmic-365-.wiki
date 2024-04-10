@@ -14,3 +14,5 @@ inside power app have solution : managed solution and unmanaged solution
 Metadata is primarily a collection of entities. Entity metadata in Dynamics 365 allows businesses to control the records created and the actions performed on them
 #plugin
 A plugin define custom business logic that can be installed microsoft dynamic crm to make customization or to enhance the standard behaviour of the platform. plugin helps in handling various events and each plugin executes a special event, in general , the plugin are write in c# can run a synchronous and asynchronous mode.
+#workflow
+the main role of workflow is to automate the various simple and complex functionalities
