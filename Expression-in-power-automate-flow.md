@@ -53,5 +53,14 @@ when action(Process) call plugin that time plugin register create assmbly and wh
 
 if we have these type of condition like : current date ago date (entity field) for example : current date is 12-04-2024 so i check if date is 4 day ago so 
 addDay(utcNow(),-4)
+addDays(items('Apply_to_each')?['dcrs_timesheetend'],-2)
+
+if we have not get perfect date that time use these type of expression :
+  dcrs_date ge @{date}  and dcrs_date lt '@{addDays(date,1)}' 
+  dcrs_date ge @{outputs('Compose')}  and dcrs_date lt '@{addDays(outputs('Compose'),1)}' 
+
+if we formate date in datetime column : formatDateTime(triggerOutputs()?['body/dcrs_timein'],'yyyy-MM-ddTHH:mm:ssZ')
+                                        formatDateTime(triggerOutputs()?['body/dcrs_timein'],'yyyy-MM-dd')
+					formatDateTime(triggerOutputs()?['body/dcrs_timein'])
 
                     
