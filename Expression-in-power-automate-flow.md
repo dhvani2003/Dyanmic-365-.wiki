@@ -60,7 +60,9 @@ if we have not get perfect date that time use these type of expression :
   dcrs_date ge @{outputs('Compose')}  and dcrs_date lt '@{addDays(outputs('Compose'),1)}' 
 
 if we formate date in datetime column : formatDateTime(triggerOutputs()?['body/dcrs_timein'],'yyyy-MM-ddTHH:mm:ssZ')
+
                                         formatDateTime(triggerOutputs()?['body/dcrs_timein'],'yyyy-MM-dd')
+
 					formatDateTime(triggerOutputs()?['body/dcrs_timein'])
 
                     
